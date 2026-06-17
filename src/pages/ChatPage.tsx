@@ -139,7 +139,7 @@ export default function ChatPage() {
 
       if (!convId) {
         const title = trimmed.length > 50 ? trimmed.slice(0, 50) + "..." : trimmed;
-        const res = await fetch("https://iqra-chatbot.railway.internal/api/gemini/conversations", {
+        const res = await fetch("https://iqra-chatbot-production.up.railway.app/api/gemini/conversations", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ title }),
@@ -150,7 +150,7 @@ export default function ChatPage() {
         setConversationId(conv.id);
       }
 
-      const streamRes = await fetch(`https://iqra-chatbot.railway.internal/api/gemini/conversations/${convId}/messages`, {
+      const streamRes = await fetch(`https://iqra-chatbot-production.up.railway.app/api/gemini/conversations/${convId}/messages`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ content: trimmed }),

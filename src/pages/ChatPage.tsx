@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect, useCallback } from "react";
 import {
   Send, GraduationCap, User, BookOpen, DollarSign, BookMarked,
-  Calendar, Clock, Building2, Phone, Trash2, Home, Bus, Bot, Sparkles, Menu, X,
+  Calendar, Clock, Building2, Phone, Trash2, Home, Bus, Bot, Menu, X,
 } from "lucide-react";
 
 interface ChatMessage {
